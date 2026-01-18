@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/usr/local/include",
+                "/usr/local/include/openfhe",
+                "/usr/local/include/openfhe/core",
+                "/usr/local/include/openfhe/pke",
+                // "/usr/local/include/openfhe/core/include/utils",
+                "/usr/local/include/openfhe/pke/scheme",
+                "/usr/local/include/openfhe/pke/scheme/ckksrns",
+                "/Users/tanmaychauhan/Desktop/crypto/openfhe-development/src/pke/include/scheme/ckksrns"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/clang",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "macos-clang-arm64"
+        }
+    ],
+    "version": 4
+}
